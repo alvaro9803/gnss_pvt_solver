@@ -1,0 +1,9 @@
+**`.gitignore`**
+```text
+venv/
+__pycache__/
+*.exe
+*.gz
+*.crx
+*.rnx
+resultado_tfg_mapa.html

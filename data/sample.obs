@@ -1,0 +1,11 @@
+3.03           OBSERVATION DATA    M (MIXED)           RINEX VERSION / TYPE
+G    1 C1C                                                  SYS / # / OBS TYPES
+E    1 C1C                                                  SYS / # / OBS TYPES
+                                                            END OF HEADER
+> 2026 03 30 12 00  0.0000000  0  3
+G01  23456789.123
+G05  21234567.890
+E11  24567890.123
+> 2026 03 30 12 00 30.0000000  0  2
+G01  23460000.500
+E11  24570000.800
