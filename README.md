@@ -6,7 +6,7 @@
 
 Este proyecto es un **Motor de Posicionamiento, Velocidad y Tiempo (PVT)** desarrollado desde cero en Python. Es capaz de procesar archivos científicos espaciales (RINEX 3.x), calcular las órbitas de los satélites GPS y resolver la posición exacta de una antena en la Tierra utilizando algoritmos iterativos.
 
-![Trayectoria calculada vs Posición Real (Random Walk)](assets\mapa_resultado.PNG)
+![Trayectoria calculada vs Posición Real (Random Walk)](assets/mapa_resultado.PNG)
 
 *En la imagen: Trayectoria calculada iterativamente (línea azul, Random Walk con un error aproximado de ~300m) frente a la coordenada oficial milimétrica de la antena receptora (chincheta roja).*
 
